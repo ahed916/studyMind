@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/data/app.db
+/data/app.db-*
+/data/eval.db
+/data/eval.db-*
+/eval/.eval_cache.json

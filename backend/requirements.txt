@@ -1,0 +1,17 @@
+pydantic==2.14.4
+pydantic-settings==2.16.3
+PyMuPDF==1.28.2
+python-dotenv==1.2.4
+httpx==0.29.0
+chromadb==1.5.9
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+groq==0.37.1
+google-genai==1.75.0
+cerebras-cloud-sdk==1.91.0
+pytest==8.4.2
+mcp==1.30.0
+argon2-cffi==25.1.0
+PyJWT==2.15.1
+email-validator==2.2.0

@@ -1,0 +1,54 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+/.env.example
+!backend/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+
+# Frontend builds and dependencies
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Local databases, vector indexes, uploaded documents, and course PDFs
+backend/data/
+/data/
+/src/data/
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.PDF
+
+# Evaluation inputs and raw outputs may contain course-derived text
+backend/eval/*.jsonl
+!backend/eval/calibration.jsonl
+!backend/eval/dataset.jsonl
+backend/eval/.eval_cache.json
+backend/eval/results/*
+!backend/eval/results/public_summary.md
+
+# Local diagnostics and intermediate documentation
+docs/
+backend/docs/
+backend/README.md
+
+# Keep only general-purpose scripts intended for users
+backend/scripts/*
+!backend/scripts/api_smoke.py
+!backend/scripts/calibrate_threshold.py
+!backend/scripts/create_user.py
+!backend/scripts/eval_misses.py
+!backend/scripts/grading_demo.py
+!backend/scripts/quiz_demo.py
